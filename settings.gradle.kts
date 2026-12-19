@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "KaliLauncher"
+rootProject.name = "WRAITH"
 include(":app")
